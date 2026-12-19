@@ -1,6 +1,6 @@
 # Procerion
 
-**An open PLC programming environment written in Rust:** an IEC 61131-3 IDE, *Procerion Logic Studio*, and
+**A PLC programming environment written in Rust:** an IEC 61131-3 IDE, *Procerion Logic Studio*, and
 its own PLC runtime, *Procerion Runtime*, with HMI, scope, fieldbus drivers and tools around them. One
 project can move between runtimes without changing tools. The first hardware target is the WAGO PFC200;
 the runtime also runs on Windows and Linux PCs, which is how Studio's **Simulate** button works.
