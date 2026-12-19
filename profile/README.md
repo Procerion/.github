@@ -1,0 +1,65 @@
+# Procerion
+
+**An open PLC programming environment written in Rust:** an IEC 61131-3 IDE, *Procerion Logic Studio*, and
+its own PLC runtime, *Procerion Runtime*, with HMI, scope, fieldbus drivers and tools around them. One
+project can move between runtimes without changing tools. The first hardware target is the WAGO PFC200;
+the runtime also runs on Windows and Linux PCs, which is how Studio's **Simulate** button works.
+
+> **Status: alpha.** Most features work and are covered by tests, but much has only been checked
+> against simulated devices. Do not use it to control machines where a fault can hurt people or
+> equipment.
+
+![Procerion Logic Studio](https://raw.githubusercontent.com/Procerion/procerion/main/screenshots/templates.png)
+
+## Get it
+
+**[Download the latest release](https://github.com/Procerion/procerion/releases/latest)**
+
+| File | For |
+|---|---|
+| `procerion-<version>-setup.exe` | Windows installer: choose the runtimes, function block libraries and extensions |
+| `procerion-<version>-windows-x86_64.zip` | the same, portable: unzip and start `procerion.exe` |
+| `procerion-runtime_<version>_armhf.ipk` | first installation on a WAGO PFC200 from its web-based management (Software Uploads) |
+| `procerion-runtime-<version>-linux-arm.zip` | runtime update package; Studio offers it over the control port |
+
+PLC extensions: [procerion-extensions releases](https://github.com/Procerion/procerion-extensions/releases) ·
+CNC: [procerion-cnc releases](https://github.com/Procerion/procerion-cnc/releases).
+Runtime packages and `SHA256SUMS` are signed; check with `procerion-runtime verify-sums <folder>`.
+
+## What it does
+
+- **Languages:** Structured Text with a language service, Function Block Diagram, Ladder Diagram and
+  Sequential Function Chart; object-oriented ST and most of IEC 61131-3:2025.
+- **Runtime:** real-time scan on Linux (`SCHED_FIFO`), several tasks on their own threads, watchdog,
+  RETAIN, online change, TLS control port with users and roles, signed updates.
+- **I/O and fieldbuses:** WAGO K-bus, Modbus TCP/RTU, BACnet/IP, EtherNet/IP, EtherCAT, PROFINET, KNX.
+- **Commissioning:** device view with fixed I/O addresses, Watch and force, and *Procerion Scope* with
+  triggers, black box, FFT, harmonics and power quality.
+- **HMI:** visualisation designer, web HMI served from the PLC, alarms with history, recipes,
+  operator logins; OPC UA server.
+- **Projects:** one TOML file that lives well in Git, PLCopen XML and CODESYS import, reports.
+- English, Norwegian, German and French throughout.
+
+## Repositories
+
+| Repository | What it holds | Licence |
+|---|---|---|
+| [procerion](https://github.com/Procerion/procerion) | Logic Studio, Procerion Runtime, adapters, fieldbus drivers, help, templates | Sustainable Use License · MIT parts |
+| [procerion-libraries](https://github.com/Procerion/procerion-libraries) | Structured Text libraries: control, signal processing, energy, Modbus, M-Bus, HAN, WAGO modules … | MIT |
+| [procerion-extensions](https://github.com/Procerion/procerion-extensions) | PLC extensions: OCPP central system for EV chargers, Apple Home bridge, Home Assistant | Sustainable Use License |
+| [procerion-cnc](https://github.com/Procerion/procerion-cnc) | CNC engine, CNC tool and operator panel with pendant support | Sustainable Use License |
+| [procerion-devices](https://github.com/Procerion/procerion-devices) | the device catalogue: couplers, modules, field devices | MIT · drawings CC BY 4.0 |
+
+Studio and the runtime are free for your own use under the
+[Sustainable Use License](https://github.com/Procerion/procerion/blob/main/LICENSE); building them into a
+commercial product needs a separate licence. Libraries, templates, examples, the plugin API and the device
+catalogue are MIT. See [LICENSING.md](https://github.com/Procerion/procerion/blob/main/LICENSING.md).
+
+## Get involved
+
+- Questions, bugs and ideas: [issues](https://github.com/Procerion/procerion/issues).
+- Contributing: [CONTRIBUTING.md](https://github.com/Procerion/procerion/blob/main/CONTRIBUTING.md).
+- Writing your own extension: [docs/WRITING-AN-EXTENSION.md](https://github.com/Procerion/procerion/blob/main/docs/WRITING-AN-EXTENSION.md).
+- Roadmap: [docs/ROADMAP.md](https://github.com/Procerion/procerion/blob/main/docs/ROADMAP.md).
+
+*WAGO, CODESYS and other names are trademarks of their owners; Procerion is not affiliated with them.*
