@@ -20,6 +20,7 @@ the runtime also runs on Windows and Linux PCs, which is how Studio's **Simulate
 | `procerion-<version>-setup.exe` | Windows installer: choose the runtimes, function block libraries and extensions |
 | `procerion-<version>-windows-x86_64.zip` | the same, portable: unzip and start `procerion.exe` |
 | `procerion-<version>-linux-x86_64.tar.gz` | Linux (x86-64, glibc 2.35+): unpack and start `procerion`; building needs Node.js 18+ with npm |
+| `procerion-<version>-macos-aarch64.tar.gz` | macOS on Apple Silicon: unpack and start `procerion`; not signed by Apple yet, so run `xattr -dr com.apple.quarantine` on the folder once |
 | `procerion-runtime_<version>_armhf.ipk` | first installation on a WAGO PFC200 from its web-based management (Software Uploads) |
 | `procerion-runtime-<version>-linux-arm.zip` | runtime update package; Studio offers it over the control port |
 
