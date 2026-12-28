@@ -46,16 +46,17 @@ Runtime packages and `SHA256SUMS` are signed; check with `procerion-runtime veri
 
 | Repository | What it holds | Licence |
 |---|---|---|
-| [procerion](https://github.com/Procerion/procerion) | Logic Studio, Procerion Runtime, adapters, fieldbus drivers, help, templates | Sustainable Use License · MIT parts |
+| [procerion](https://github.com/Procerion/procerion) | Logic Studio, Procerion Runtime, adapters, fieldbus drivers, help, templates | MIT or Apache-2.0 |
 | [procerion-libraries](https://github.com/Procerion/procerion-libraries) | Structured Text libraries: control, signal processing, energy, Modbus, M-Bus, HAN, WAGO modules … | MIT |
-| [procerion-extensions](https://github.com/Procerion/procerion-extensions) | PLC extensions: OCPP central system for EV chargers, Apple Home bridge, Home Assistant | Sustainable Use License |
-| [procerion-cnc](https://github.com/Procerion/procerion-cnc) | CNC engine, CNC tool and operator panel with pendant support | Sustainable Use License |
+| [procerion-extensions](https://github.com/Procerion/procerion-extensions) | PLC extensions: OCPP central system for EV chargers, Apple Home bridge, Home Assistant | MIT or Apache-2.0 |
+| [procerion-cnc](https://github.com/Procerion/procerion-cnc) | CNC engine, CNC tool and operator panel with pendant support | MIT or Apache-2.0 |
 | [procerion-devices](https://github.com/Procerion/procerion-devices) | the device catalogue: couplers, modules, field devices | MIT · drawings CC BY 4.0 |
 
-Studio and the runtime are free for your own use under the
-[Sustainable Use License](https://github.com/Procerion/procerion/blob/main/LICENSE); building them into a
-commercial product needs a separate licence. Libraries, templates, examples, the plugin API and the device
-catalogue are MIT. See [LICENSING.md](https://github.com/Procerion/procerion/blob/main/LICENSING.md).
+Procerion is open source, under the
+[MIT License](https://github.com/Procerion/procerion/blob/main/LICENSE-MIT) or the
+[Apache License 2.0](https://github.com/Procerion/procerion/blob/main/LICENSE-APACHE), at your option.
+Libraries, templates, examples and the device catalogue are MIT. If you build a product on Procerion, we
+would be glad if you mentioned it. See [LICENSING.md](https://github.com/Procerion/procerion/blob/main/LICENSING.md).
 
 ## Get involved
 
